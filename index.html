@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fondi_hack</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+
+    <div class="top">
+        <div class="title">fondi_hack</div>
+        <div class="menuIcon" onclick="toggleMenu()">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <div id="menuBox" class="menu">
+        <button onclick="setStyle(1)">Style 🅰</button>
+        <button onclick="setStyle(2)">Style 🄰</button>
+        <button onclick="setStyle(3)">Style 🅐</button>
+        <button onclick="setStyle(4)">Style Ⓐ</button>
+    </div>
+
+    <div class="elon">⚡🅴🅻🅾🅽⚡</div>
+
+    <textarea id="input" placeholder="Type here..." oninput="convert()"></textarea>
+
+    <div class="outputRow">
+        <textarea id="output" class="output" readonly></textarea>
+        <button class="copyBtn" onclick="copyOutput()">COPY</button>
+    </div>
+
+</div>
+
+<div class="notice">
+    <b>Fondi Notice:</b><br>
+    Fondi allows a maximum of <b>6 styled characters</b> like 🅰, 🄰, 🅐.<br>
+    Each styled letter counts as <b>2 characters</b> inside Fondi.<br>
+    Ⓐ counts as  <b>1 character</b>.<br>
+    so you can use the full 12.
+</div>
+
+<div id="projectContent">
+  <!-- আপনার সব কন্টেন্ট এখানে থাকবে -->
+</div>
+
+<!-- Join Button -->
+<div class="joinContainer">
+    <button id="joinBtn">join Aloo Gang 😁</button>
+    <span id="joinCount">0</span>
+</div>
+
+<!-- Copy Example -->
+<div class="copyContainer">
+    <span id="myText">&lt;size=99&gt;me</span>
+    <button class="copyBtnExample">Copy</button>
+</div>
+
+<div class="copyContainer">
+    <span id="myText2">&lt;size=9999&gt;I</span>
+    <button class="copyBtnExample">Copy</button>
+</div>
+
+<h2>Fondi Style Name Color</h2>
+
+<div class="inputBox">
+    <input id="nameInput" placeholder="Type your name..." onkeyup="updateList()">
+</div>
+<button 
+  style="
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background: linear-gradient(90deg, #f78ca0, #fbc2eb);
+    color:white;
+    font-weight:500;
+    font-size:16px;
+    cursor:pointer;
+    transition: 0.3s;
+  " 
+  onclick="window.location='https://62bd78f7.streak-link.com/CtXrxSaWFh2jW8NuQQMxuGD6/https%3A%2F%2Fdocs.google.com%2Fforms%2Fd%2F1OT4N6XOVH3_hmTjfOW1VG2fTFaNNvdRWJ4ej1CVMoFo%2Fviewform%3Fedit_requested%3Dtrue%23responses'"
+  onmouseover="this.style.opacity='0.9'"
+  onmouseout="this.style.opacity='1'"
+>
+  create your community 
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
